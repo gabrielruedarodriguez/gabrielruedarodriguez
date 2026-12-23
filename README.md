@@ -2,19 +2,17 @@
 
 **Senior Backend & AI Engineer** · Madrid
 
-Construyo backend que aguanta carga y funcionalidades de IA que llegan a producción. Más de 5 años con Python, Django, FastAPI, PostgreSQL y Kafka.
-
 [gabrielrueda.dev](https://gabrielrueda.dev) · [Malt](https://www.malt.es/profile/gabrielruedarodriguez) · [LinkedIn](https://www.linkedin.com/in/gabrielerr) · [gabrielrueda95@gmail.com](mailto:gabrielrueda95@gmail.com)
 
-## Qué hago
+## Sobre mí
 
-**IA para observabilidad** con asistente conversacional, análisis de causa raíz y correlación de eventos sobre Elastic Agent Builder.
+Construyo backend que aguanta carga y funcionalidades de IA que llegan a producción.
 
-**APIs como producto** con versionado, OpenTelemetry, rate limiting y auditoría.
+Llevo más de 5 años diseñando APIs, microservicios y sistemas orientados a eventos con Python, Django y FastAPI sobre PostgreSQL, Kafka y Celery. En IA construyo lo que hay detrás del modelo, como asistentes conversacionales, agentes aislados por cliente, análisis de causa raíz, correlación de eventos y control del consumo de tokens.
 
-**Desarrollo agent-first**, donde los agentes escriben el código y yo defino la arquitectura, el contexto y la verificación.
+Trabajo agent-first. Los agentes escriben el código y yo defino la arquitectura, les doy el contexto correcto y verifico el resultado con tests y revisión. Eso me permite entregar más rápido sin soltar la calidad, y me ha enseñado dónde falla el código generado por IA y cómo arreglarlo.
 
-**Aprendiendo** RAG, fine-tuning con QLoRA y sistemas multiagente.
+Ahora mismo estoy profundizando en RAG, fine-tuning con QLoRA y sistemas multiagente.
 
 ## Tres formas de trabajar conmigo
 
