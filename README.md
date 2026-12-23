@@ -2,7 +2,7 @@
 
 **Senior Backend & AI Engineer** · Madrid
 
-[gabrielrueda.dev](https://gabrielrueda.dev) · [Malt](https://www.malt.es/profile/gabrielruedarodriguez) · [LinkedIn](https://www.linkedin.com/in/gabrielerr) · [gabrielrueda95@gmail.com](mailto:gabrielrueda95@gmail.com)
+[gabrielrueda.dev](https://gabrielrueda.dev) · [Malt](https://www.malt.es/profile/gabrielruedarodriguez) · [LinkedIn](https://www.linkedin.com/in/gabrielerr) · [hola@gabrielrueda.dev](mailto:hola@gabrielrueda.dev)
 
 ## Sobre mí
 
@@ -48,4 +48,4 @@ Más detalle, decisiones técnicas y reseñas de clientes en [gabrielrueda.dev](
 
 ## ¿Necesitas un backend senior que entre rápido?
 
-Colaboro con empresas y agencias por proyecto o de forma continua, en remoto o híbrido desde Madrid. Cuéntame qué necesitas en [gabrielrueda95@gmail.com](mailto:gabrielrueda95@gmail.com).
+Colaboro con empresas y agencias por proyecto o de forma continua, en remoto o híbrido desde Madrid. Cuéntame qué necesitas en [hola@gabrielrueda.dev](mailto:hola@gabrielrueda.dev).
